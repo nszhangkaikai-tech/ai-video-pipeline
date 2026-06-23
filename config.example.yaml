@@ -1,0 +1,22 @@
+# ai-video-gen 配置模板
+# 复制为 config.yaml 并填入你的 API Key
+
+api:
+  base_url: "https://api.aicopy.top"
+  api_key: ""  # 必填，需有视频模型权限
+  timeout: 900
+
+defaults:
+  model: "sora-v3-fast"
+  resolution: "720p"
+  aspect_ratio: "16:9"
+  duration: 6  # 每个场景时长（秒）
+
+output:
+  dir: "~/Videos/ai-generated"
+  format: "mp4"
+
+tts:
+  enabled: false
+  voice: "zhichu"
+  style: "教学讲解"

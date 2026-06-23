@@ -1,0 +1,172 @@
+{
+  "pipelines": [
+    {
+      "id": "tutorial",
+      "name": "口播教程",
+      "description": "真人讲解风格，画面配合讲解内容",
+      "category": "generated",
+      "stability": "production",
+      "stages": ["research", "proposal", "script", "scene_plan", "assets", "edit", "compose"],
+      "default_duration": 60,
+      "scene_structure": [
+        {"name": "开场", "ratio": 0.10, "desc": "标题展示+主题引入"},
+        {"name": "概念讲解", "ratio": 0.25, "desc": "核心概念解释"},
+        {"name": "操作演示", "ratio": 0.35, "desc": "实际操作或代码演示"},
+        {"name": "总结回顾", "ratio": 0.20, "desc": "要点总结+记忆强化"},
+        {"name": "结尾引导", "ratio": 0.10, "desc": "关注/点赞引导+预告"}
+      ],
+      "prompt_template": {
+        "style": "tutorial, educational, clean background, professional presenter",
+        "visual": "screen recording style, code editor, terminal, diagrams",
+        "pacing": "medium, clear transitions, step-by-step"
+      },
+      "tts_voice": "zhichu",
+      "budget_usd": 0.50
+    },
+    {
+      "id": "product_demo",
+      "name": "产品演示",
+      "description": "产品展示风格，突出功能和卖点",
+      "category": "generated",
+      "stability": "production",
+      "stages": ["research", "proposal", "script", "scene_plan", "assets", "edit", "compose"],
+      "default_duration": 45,
+      "scene_structure": [
+        {"name": "产品亮相", "ratio": 0.15, "desc": "产品外观+品牌展示"},
+        {"name": "核心功能", "ratio": 0.30, "desc": "主要功能演示"},
+        {"name": "使用场景", "ratio": 0.25, "desc": "实际使用场景展示"},
+        {"name": "对比优势", "ratio": 0.15, "desc": "与竞品对比或数据展示"},
+        {"name": "行动号召", "ratio": 0.15, "desc": "购买引导+优惠信息"}
+      ],
+      "prompt_template": {
+        "style": "product showcase, modern, sleek, premium feel",
+        "visual": "product shots, UI screenshots, lifestyle scenes",
+        "pacing": "dynamic, engaging, highlight key features"
+      },
+      "tts_voice": "zhichu",
+      "budget_usd": 1.00
+    },
+    {
+      "id": "knowledge",
+      "name": "知识讲解",
+      "description": "图文动画风格，旁白解说配合动画",
+      "category": "generated",
+      "stability": "production",
+      "stages": ["research", "proposal", "script", "scene_plan", "assets", "edit", "compose"],
+      "default_duration": 90,
+      "scene_structure": [
+        {"name": "问题引入", "ratio": 0.10, "desc": "提出问题或悬念"},
+        {"name": "背景介绍", "ratio": 0.15, "desc": "相关背景知识"},
+        {"name": "核心讲解", "ratio": 0.40, "desc": "主要知识点讲解"},
+        {"name": "案例分析", "ratio": 0.20, "desc": "实际案例或数据"},
+        {"name": "总结升华", "ratio": 0.15, "desc": "总结+延伸思考"}
+      ],
+      "prompt_template": {
+        "style": "educational animation, infographic, data visualization",
+        "visual": "charts, diagrams, animated explainers, motion graphics",
+        "pacing": "steady, informative, clear narration"
+      },
+      "tts_voice": "zhichu",
+      "budget_usd": 0.30
+    },
+    {
+      "id": "animated_explainer",
+      "name": "动画解释器",
+      "description": "全动画风格，适合科普和概念解释",
+      "category": "generated",
+      "stability": "production",
+      "stages": ["research", "proposal", "script", "scene_plan", "assets", "edit", "compose", "publish"],
+      "default_duration": 120,
+      "scene_structure": [
+        {"name": "钩子", "ratio": 0.08, "desc": "吸引注意力的开场"},
+        {"name": "问题设定", "ratio": 0.12, "desc": "提出核心问题"},
+        {"name": "解释展开", "ratio": 0.45, "desc": "逐步解释概念"},
+        {"name": "可视化示例", "ratio": 0.20, "desc": "图表/动画示例"},
+        {"name": "总结+行动", "ratio": 0.15, "desc": "总结要点+引导"}
+      ],
+      "prompt_template": {
+        "style": "motion graphics, flat design, colorful, engaging",
+        "visual": "animated characters, icons, charts, transitions",
+        "pacing": "dynamic, visual variety, 8-10s per enhancement"
+      },
+      "tts_voice": "zhichu",
+      "budget_usd": 2.00
+    },
+    {
+      "id": "documentary",
+      "name": "纪录片蒙太奇",
+      "description": "真实素材剪辑，纪录片风格",
+      "category": "footage_led",
+      "stability": "beta",
+      "stages": ["research", "proposal", "scene_plan", "assets", "edit", "compose"],
+      "default_duration": 90,
+      "requires_footage": true,
+      "scene_structure": [
+        {"name": "氛围建立", "ratio": 0.15, "desc": "环境/场景建立"},
+        {"name": "主体展示", "ratio": 0.35, "desc": "核心内容"},
+        {"name": "细节特写", "ratio": 0.25, "desc": "细节/特写镜头"},
+        {"name": "情感升华", "ratio": 0.15, "desc": "情感/主题升华"},
+        {"name": "余韵收尾", "ratio": 0.10, "desc": "留白/余韵"}
+      ],
+      "prompt_template": {
+        "style": "documentary, cinematic, natural lighting",
+        "visual": "stock footage, real scenes, people, nature",
+        "pacing": "slow, contemplative, music-driven"
+      },
+      "tts_voice": null,
+      "budget_usd": 1.50
+    },
+    {
+      "id": "screen_demo",
+      "name": "屏幕录制演示",
+      "description": "屏幕录制+旁白，软件操作演示",
+      "category": "screen_led",
+      "stability": "production",
+      "stages": ["script", "scene_plan", "assets", "edit", "compose"],
+      "default_duration": 60,
+      "requires_screen_recording": true,
+      "scene_structure": [
+        {"name": "介绍", "ratio": 0.10, "desc": "介绍要演示的内容"},
+        {"name": "操作演示", "ratio": 0.60, "desc": "实际操作步骤"},
+        {"name": "结果展示", "ratio": 0.15, "desc": "展示最终结果"},
+        {"name": "总结", "ratio": 0.15, "desc": "要点总结"}
+      ],
+      "prompt_template": {
+        "style": "screen recording, tutorial, step-by-step",
+        "visual": "screen capture, cursor highlights, zoom effects",
+        "pacing": "steady, clear narration, pause between steps"
+      },
+      "tts_voice": "zhichu",
+      "budget_usd": 0.20
+    },
+    {
+      "id": "cinematic",
+      "name": "电影风格",
+      "description": "电影预告片、情绪剪辑",
+      "category": "generated",
+      "stability": "production",
+      "stages": ["research", "proposal", "scene_plan", "assets", "edit", "compose"],
+      "default_duration": 30,
+      "scene_structure": [
+        {"name": "开场", "ratio": 0.20, "desc": "氛围建立"},
+        {"name": "冲突", "ratio": 0.30, "desc": "冲突/张力"},
+        {"name": "高潮", "ratio": 0.30, "desc": "高潮/转折"},
+        {"name": "收尾", "ratio": 0.20, "desc": "余韵/悬念"}
+      ],
+      "prompt_template": {
+        "style": "cinematic, dramatic, film grain, color grading",
+        "visual": "dramatic lighting, slow motion, epic shots",
+        "pacing": "building tension, dramatic pauses, music-driven"
+      },
+      "tts_voice": null,
+      "budget_usd": 2.50
+    }
+  ],
+  "transitions": ["fade", "slide_left", "slide_right", "zoom_in", "cut", "dissolve", "wipe"],
+  "aspect_ratios": [
+    {"value": "16:9", "label": "横屏 (16:9)", "use_case": "YouTube/B站"},
+    {"value": "9:16", "label": "竖屏 (9:16)", "use_case": "抖音/快手"},
+    {"value": "1:1", "label": "方形 (1:1)", "use_case": "小红书/朋友圈"},
+    {"value": "4:3", "label": "标准 (4:3)", "use_case": "传统屏幕"}
+  ]
+}

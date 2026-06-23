@@ -1,0 +1,94 @@
+{
+  "models": [
+    {
+      "id": "grok-imagine-1.0-video",
+      "display_name": "GROK 1.0",
+      "api_type": "grok",
+      "endpoint": "/v1/videos",
+      "modes": ["文生视频", "首帧生成视频", "多参考图生成视频"],
+      "resolutions": ["480p", "720p"],
+      "max_duration": 6,
+      "description": "快速生成，质量一般"
+    },
+    {
+      "id": "grok-imagine-video-1.5-preview",
+      "display_name": "GROK 1.5 Preview",
+      "api_type": "grok_preview",
+      "endpoint": "/v1/videos",
+      "modes": ["首帧生成视频"],
+      "resolutions": ["720p"],
+      "max_duration": 6,
+      "description": "仅支持首帧模式，质量较好"
+    },
+    {
+      "id": "sora-v3-fast",
+      "display_name": "Sora V3 Fast",
+      "api_type": "sora_v3",
+      "endpoint": "/v1/videos",
+      "modes": ["文生视频", "首帧生成视频", "首尾帧生成视频", "参考图生成视频", "多参考图生成视频"],
+      "resolutions": ["480p", "720p"],
+      "max_duration": 6,
+      "description": "速度快，支持多种模式"
+    },
+    {
+      "id": "sora-v3-pro",
+      "display_name": "Sora V3 Pro",
+      "api_type": "sora_v3",
+      "endpoint": "/v1/videos",
+      "modes": ["文生视频", "首帧生成视频", "首尾帧生成视频", "参考图生成视频", "多参考图生成视频"],
+      "resolutions": ["480p", "720p"],
+      "max_duration": 6,
+      "description": "质量最高，速度较慢"
+    },
+    {
+      "id": "firefly-veo31",
+      "display_name": "VEO 3.1",
+      "api_type": "openai",
+      "endpoint": "/v1/chat/completions",
+      "model_id_template": "firefly-veo31-{duration}s-{aspect_ratio}-{resolution}",
+      "modes": ["文生视频", "首帧生成视频", "首尾帧生成视频", "多参考图生成视频"],
+      "resolutions": ["720p", "1080p"],
+      "max_duration": 10,
+      "description": "Google 高质量模型"
+    },
+    {
+      "id": "firefly-kling3",
+      "display_name": "可灵 3.0",
+      "api_type": "openai",
+      "endpoint": "/v1/chat/completions",
+      "model_id_template": "firefly-kling3-{duration}s-{aspect_ratio}-{resolution}",
+      "modes": ["文生视频", "首帧生成视频", "首尾帧生成视频"],
+      "resolutions": ["720p", "1080p"],
+      "max_duration": 15,
+      "description": "国产模型，中文友好"
+    },
+    {
+      "id": "firefly-kling3omni",
+      "display_name": "可灵 3.0 Omni",
+      "api_type": "openai",
+      "endpoint": "/v1/chat/completions",
+      "model_id_template": "firefly-kling3omni-{duration}s-{aspect_ratio}-{resolution}",
+      "modes": ["文生视频", "首帧生成视频", "首尾帧生成视频"],
+      "resolutions": ["720p", "1080p"],
+      "max_duration": 10,
+      "description": "可灵全能版"
+    },
+    {
+      "id": "firefly-runway45",
+      "display_name": "Runway Gen-4.5",
+      "api_type": "openai",
+      "endpoint": "/v1/chat/completions",
+      "model_id_template": "firefly-runway45-{duration}s-{aspect_ratio}-720p",
+      "modes": ["文生视频"],
+      "resolutions": ["720p"],
+      "max_duration": 10,
+      "description": "Runway 最新模型，仅文生视频"
+    }
+  ],
+  "api_config": {
+    "base_url": "https://api.aicopy.top",
+    "timeout": 900,
+    "poll_interval": 5,
+    "max_poll_attempts": 120
+  }
+}
